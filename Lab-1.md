@@ -15,9 +15,16 @@ First, I wrote some slightly modified data preparation code to improve on the pr
 - First, I found the part of speech for each word using `nltk.pos_tag()`.  Next, I counted the frequency of each part of speech.
 
 # Screenshots
-
+Task 1: https://github.com/zbutton314/CS-5560/blob/main/Lab1/screenshots/lab1_task1.png
+Task 2: https://github.com/zbutton314/CS-5560/blob/main/Lab1/screenshots/lab1_task2.png
+Task 3: https://github.com/zbutton314/CS-5560/blob/main/Lab1/screenshots/lab1_task3.png
 
 # Video
-
+N/A
 
 # Conclusion
+### What have you learned?
+I have limited experience with the `nltk` package, so I learned a small amount of functionality.  Primarily, this lab gave me a solid overview of Google Colab, which will be a useful tool for future collaborations and workshops.
+
+### What challenges did you face?
+The only real challenge I faced in ICP-1 was accessing the provided data file from Google Colab. The idea of mounting Google Drive was new to me, but it only took a couple minutes to create my data folder and load the file into Colab memory.
