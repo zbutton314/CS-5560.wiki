@@ -15,9 +15,9 @@ First, I wrote some slightly modified data preparation code to improve on the pr
 - First, I found the part of speech for each word using `nltk.pos_tag()`.  Next, I counted the frequency of each part of speech.
 
 # Screenshots
-Task 1: https://github.com/zbutton314/CS-5560/blob/main/Lab1/screenshots/lab1_task1.png
-Task 2: https://github.com/zbutton314/CS-5560/blob/main/Lab1/screenshots/lab1_task2.png
-Task 3: https://github.com/zbutton314/CS-5560/blob/main/Lab1/screenshots/lab1_task3.png
+* Task 1: https://github.com/zbutton314/CS-5560/blob/main/Lab1/screenshots/lab1_task1.png
+* Task 2: https://github.com/zbutton314/CS-5560/blob/main/Lab1/screenshots/lab1_task2.png
+* Task 3: https://github.com/zbutton314/CS-5560/blob/main/Lab1/screenshots/lab1_task3.png
 
 # Video
 N/A
