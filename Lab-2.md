@@ -11,8 +11,8 @@ The POS tagging, NER, and lemmatization were easy enough to complete using the N
 * Task 1: https://github.com/zbutton314/CS-5560/blob/main/Lab2/screenshots/lab2_task1.png
 * Task 2: https://github.com/zbutton314/CS-5560/blob/main/Lab2/screenshots/lab2_task2.png
 * Task 3: 
-* * https://github.com/zbutton314/CS-5560/blob/main/Lab2/screenshots/lab2_task3a.png
-* * https://github.com/zbutton314/CS-5560/blob/main/Lab2/screenshots/lab2_task3b.png
+  * https://github.com/zbutton314/CS-5560/blob/main/Lab2/screenshots/lab2_task3a.png
+  * https://github.com/zbutton314/CS-5560/blob/main/Lab2/screenshots/lab2_task3b.png
 * Task 4: https://github.com/zbutton314/CS-5560/blob/main/Lab2/screenshots/lab2_task4.png
 * Task 5: https://github.com/zbutton314/CS-5560/blob/main/Lab2/screenshots/lab2_task5.png
 
