@@ -12,16 +12,17 @@ My first transformation filtered the data to gender == "Female", my second rando
 My first action returned 10 randomly selected rows of data, my second printed the number of rows across the RDD, and my third saved the data to a text file in the Google Drive.
 
 # Screenshots
-Task 1 (Display Function): https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1_display.png
-Task 1a: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1a.png
-Task 1b: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1b.png
-Task 1c: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1c.png
-Task 2: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2.png
-Task 2c Output:
-https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2c_a.png
-https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2c_b.png
-https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2c_c.png
-Video
+* Task 1 (Display Function): https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1_display.png
+* Task 1a: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1a.png
+* Task 1b: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1b.png
+* Task 1c: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1c.png
+* Task 2: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2.png
+* Task 2c Output:
+  * https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2c_a.png
+  * https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2c_b.png
+  * https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2c_c.png
+
+# Video
 N/A
 
 # Conclusion
