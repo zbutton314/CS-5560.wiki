@@ -1,33 +1,37 @@
 # Description
-This was a simple ICP, to write three transformations and three actions on a PySpark dataframe from the given input data.
+ICP-5 primarily covered two topics: TF-IDF and Word2Vec.
 
 # Objective
-The objective was to write transformations and actions that weren't used in the given source code. I was able to pick a few from the lecture slides and easily verify their implementation through Spark documentation.
+The first objective was to find the top 10 words per document across a corpus of example text files in terms of TF-IDF values.  The second objective was to find the most similar words in each document to these Top 10 TF-IDF words, in terms of cosine similarity (after transforming via W2V).
 
 # Design/Implementation
-First, I wrote a simple function to quickly output some basic information about any PySpark dataframe, to make for quicker validation. This function printed the number of rows and columns, as well as the first n rows of data (specified by the user).
+The first step was data collection and ingestion.  I chose to copy five Wikipedia articles relating to the word "spark".  I manually removed images, tables, and formatting in order to save each article as a plain text file.  Next, I used a simple import function to read the text and remove unwanted pieces: unicode spaces ("\xa0") and citation markers (looking like "[10]").
 
-My first transformation filtered the data to gender == "Female", my second randomly selected about 50% of rows, and my third combined these two subsets using a union.
+Next, I wrote a function to accept a Spark DF of token vectors (documents) and return the top n TF-IDF terms for each document.  I use a CountVectorizer to find the term frequency and an IDF model for scaling, before connecting the resulting values back to the original terms. By placing all these values into a Pandas data frame, I can easily find the most meaningful terms for each document.  I return the results in a dictionary, so that they are easily stored in a single data structure.  The three pieces of this objective required different input data for the function.  The first used the original words, the second used their lemmatized form, and the third used 2-grams of the raw data.
 
-My first action returned 10 randomly selected rows of data, my second printed the number of rows across the RDD, and my third saved the data to a text file in the Google Drive.
+Finally, the specific goals for the second objective weren't completely clear - my interpretation was to use the entire corpus of text to find synonyms for every term appearing in the Top 10 TF-IDF lists above.  This function fits a Word2Vec model to the input Spark data frame, loops through each of the five documents, loops through each of the Top 10 most important terms for that document, and prints the Top 5 synonyms (along with cosine similarity).  The function itself accepts "mode" as an argument, which allowed me to switch easily between raw, lemmatized, and 2-gram input.
 
 # Screenshots
-* Task 1 (Display Function): https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1_display.png
-* Task 1a: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1a.png
-* Task 1b: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1b.png
-* Task 1c: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task1c.png
-* Task 2: https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2.png
-* Task 2c Output:
-  * https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2c_a.png
-  * https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2c_b.png
-  * https://github.com/zbutton314/CS-5560/blob/main/Lab4/screenshots/lab4_task2c_c.png
+* Data Import
+  * Function: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_import_function.png
+  * Usage: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_import_usage.png
+* Task 1
+  * Function: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task1_function.png
+  * Raw: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task1_a.png
+  * Lemmatized: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task1_b.png
+  * N-Gram: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task1_c.png
+* Task 2
+  * Function: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task2_function.png
+  * Raw: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task2_a.png
+  * Lemmatized: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task2_b.png
+  * N-Gram: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task2_c.png
 
 # Video
 N/A
 
 # Conclusion
 ### What have you learned?
-I learned the basics of MapReduce and PySpark transformations/actions. Fortunately, once you learn the syntax, most available methods are very easy to implement.
+I learned how to use several components of Spark MLlib, which were absolutely essential for this lab.  Previously, my machine learning experience has lived outside the Spark ecosystem, and I was amazed at the speed of these tools.
 
 ### What challenges did you face?
-The primary challenge here was understanding MapReduce (although it wasn't used in my code) and the difference between a dataframe and RDD. For example, I used both the sample transformation (which was returned to a new dataframe object) and the takeSample action (which returned the result to memory). A simple dataframe.rdd was needed to use the latter. My initial confusion was because most Python functions/methods allow both assignment or returning the result to the console, but it's an easy adjustment.
+The coding wasn't too much of an issue for this lab - the bigger challenge was understanding the output of the various MLlib classes and how they fed into each other. Primarily, using a low numFeatures with HashingTF resulted in very odd (and uninterpretable) output.  Once I switched to using a CountVectorizer, I started seeing the expected results for term frequencies, and I could also easily link these TF values back to the original vocabulary from the input text.
