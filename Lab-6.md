@@ -14,26 +14,20 @@ Finally, gensim's CoherenceModel class allows for four different coherence metri
 In the end, the best-performing combination was Parameter Setting 14, with an averaged coherence value of -0.456 (may appear different without setting a random seed).  This represents 3 topics, 15 passes, and decay = 0.67. When viewing the LDA visualization, the separation between topics is impressive - they all lie in distinct regions of the multidimensional space. They are also quite large, with Topic 3 (the smallest) containing 32% of the vocabulary's tokens.
 
 # Screenshots
-* Data Import
-  * Function: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_import_function.png
-  * Usage: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_import_usage.png
-* Task 1
-  * Function: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task1_function.png
-  * Raw: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task1_a.png
-  * Lemmatized: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task1_b.png
-  * N-Gram: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task1_c.png
-* Task 2
-  * Function: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task2_function.png
-  * Raw: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task2_a.png
-  * Lemmatized: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task2_b.png
-  * N-Gram: https://github.com/zbutton314/CS-5560/blob/main/Lab5/screenshots/lab5_task2_c.png
+* Model Build: https://github.com/zbutton314/CS-5560/blob/main/Lab6/screenshots/lab6_model_build_function.png
+* Grid Search:
+  * Code: https://github.com/zbutton314/CS-5560/blob/main/Lab6/screenshots/lab6_grid_search.png
+  * Results: https://github.com/zbutton314/CS-5560/blob/main/Lab6/screenshots/lab6_grid_search_results.png
+* Best Result:
+  * Code: https://github.com/zbutton314/CS-5560/blob/main/Lab6/screenshots/lab6_best_result.png
+  * Viz: https://github.com/zbutton314/CS-5560/blob/main/Lab6/screenshots/lab6_best_result_viz.png
 
 # Video
 N/A
 
 # Conclusion
 ### What have you learned?
-
+I learned how to apply an LDA model and what basic parameters are available through gensim's implementation.
 
 ### What challenges did you face?
-
+I didn't face many challenges in this lab, since the process of hyperparameter tuning is very familiar. My main questions are related to the details of the various coherence metrics, so that will be an area of further research.
