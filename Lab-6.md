@@ -2,7 +2,7 @@
 ICP-6 covered Latent Dirichlet Allocation models and coherence scores.
 
 # Objective
-Our object here was to tune three hyperparameters (of our choosing) for the LDA model presented in the source code. For each combination of hyperparameter values, I recorded a coherence score and identified the optimal setting (of 64 possible settings).
+Our objective here was to tune three hyperparameters (of our choosing) for the LDA model presented in the source code. For each combination of hyperparameter values, I recorded a coherence score and identified the optimal setting (of 64 possible settings).
 
 # Design/Implementation
 First, I decided to set the alpha and eta inputs to "auto", since that option is available via the gensim LdaModel class. A value of "auto" allows the model to decide an optimal hyperparameter value at runtime, so we don't have to. By switching to "auto" from an eta value of 0.61, I immediately saw an improvement in coherence.
